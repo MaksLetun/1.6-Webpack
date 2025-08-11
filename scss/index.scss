@@ -1,0 +1,22 @@
+@use 'base/variables' as *;
+@use 'base/fonts';
+@use 'base/reset';
+
+// Компоненты
+@use 'components/call';
+@use 'components/feedback';
+
+// Макеты
+@use 'layout/footer';
+@use 'layout/side_menu';
+
+// Страницы
+@use 'pages/modul_1';
+@use 'pages/modul_2';
+@use 'pages/modul_3';
+@use 'pages/modul_4';
+
+// Основные стили
+body {
+  font-family: fonts.$main-font;
+}
